@@ -1,0 +1,48 @@
+.intro {
+  max-width: 36rem;
+  margin: 0 auto;
+  padding: clamp(2rem, 6vw, 4rem) clamp(1.25rem, 4vw, 2rem) 3rem;
+  text-align: left;
+}
+
+.intro__eyebrow {
+  margin: 0 0 0.5rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.intro__title {
+  margin: 0 0 1rem;
+  font-size: clamp(2.5rem, 8vw, 3.5rem);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  color: var(--heading);
+}
+
+.intro__lead {
+  margin: 0 0 2rem;
+  font-size: 1.0625rem;
+  line-height: 1.55;
+}
+
+.intro__section {
+  margin-bottom: 1.75rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--rule);
+}
+
+.intro__section h2 {
+  margin: 0 0 0.65rem;
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--heading);
+}
+
+.intro__section p {
+  margin: 0;
+  line-height: 1.6;
+}
